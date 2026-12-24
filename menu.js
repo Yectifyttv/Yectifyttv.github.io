@@ -8,6 +8,8 @@
 const pages = [
   { name: "Home",     file: "index.html" },
   { name: "Projects", file: "projects.html" },
+  { name: "Electornics", file: "projects.html" },
+  { name: "Downloads", file: "projects.html" },
 ];
 
 // Work out which page we're on, so its tab can be highlighted.
