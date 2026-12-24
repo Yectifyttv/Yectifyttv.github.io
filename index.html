@@ -1,24 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
+<!-- THE HOME PAGE -->
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>My Website</title>
-  <style>
-    body {
-      background: #f4f1ea;
-      color: #222222;
-      font-family: Arial, sans-serif;
-      max-width: 650px;
-      margin: 60px auto;
-      padding: 0 20px;
-    }
-    h1 { color: #2563eb; }
-  </style>
+  <title>Yectify</title>
+  <meta name="description" content="Yectify's website: projects and links.">
+
+  <!-- These lines link this page to the other files -->
+  <link rel="stylesheet" href="style.css">
+  <script src="menu.js" defer></script>
+  <script src="robot.js" defer></script>
 </head>
 <body>
-  <h1>Hi, I'm learning to make websites!</h1>
-  <p>This is my first page.</p>
-  <a href="https://github.com">A link to GitHub</a>
+
+  <!-- menu.js fills in the tabs here -->
+  <nav id="menu" aria-label="Pages"><a href="index.html">Home</a></nav>
+
+  <header>
+    <h1>YECTIFY</h1>
+    <p>Player 1 has entered</p>
+    <!-- robot.js draws the robot in here -->
+    <button id="game" aria-label="Make the robot jump for a coin">
+      <canvas width="192" height="96"></canvas>
+    </button>
+    <p id="score" aria-live="polite">Click the robot's world to jump</p>
+  </header>
+
+  <!-- ABOUT ME: change the words between <p> and </p> -->
+  <section>
+    <h2>About me</h2>
+    <p>I'm learning how to build websites, and this is my first one.</p>
+  </section>
+
+  <!-- MY LINKS: to add one, copy the <a> line and change the address and the name -->
+  <section>
+    <h2>Find me</h2>
+    <div class="links">
+      <a href="https://github.com/yectifyttv">GitHub</a>
+    </div>
+  </section>
+
 </body>
 </html>
